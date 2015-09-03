@@ -39,9 +39,9 @@ Options
 
 
 If you want to set custom options **after** you load the library (sync version):
-```javascript
+```html
 <script src="SmoothScroll.js"></script>
-<script>SmoothScroll({ keyboardSupport: false })</script>,
+<script>SmoothScroll({ keyboardSupport: false })</script>
 ```
 
 If you want to set custom options **before** you load the library (async version):
@@ -52,6 +52,6 @@ If you want to set custom options **before** you load the library (async version
 
 Or using an async loading library
 ```javascript
-window.SmoothScrollOptions = { keyboardSupport: false }
-loadLibrary('SmoothScroll.js') // async loading
+window.SmoothScrollOptions = { keyboardSupport: false } 
+loadLibrary('SmoothScroll.js') // your async loading method of choice
 ```
