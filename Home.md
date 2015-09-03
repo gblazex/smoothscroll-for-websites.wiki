@@ -1,10 +1,10 @@
 # Public API #
 
-You can change the options by passing your custom options:
+You set options by passing your custom options in an object:
 
     SmoothScroll({ stepSize: 20 })
 
-And destroy SmoothScroll by calling destroy as early as possible:
+To disable on a certain site call `destroy` as early as possible:
 
     SmoothScroll.destroy()
 
