@@ -34,5 +34,5 @@ Options
     touchpadSupport   : false, // ignore touchpad by default
     fixedBackground   : true, 
     excluded          : ''    
-};
+}
 ```
