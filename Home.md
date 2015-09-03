@@ -46,7 +46,7 @@ If you want to set custom options **after** you load the library (sync version):
 
 If you want to set custom options **before** you load the library (async version):
 ```html
-<script>SmoothScrollOptions = { keyboardSupport: false }</script>
+<script>window.SmoothScrollOptions = { keyboardSupport: false }</script>
 <script async src="SmoothScroll.js"></script>
 ```
 
