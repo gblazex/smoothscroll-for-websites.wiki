@@ -36,3 +36,22 @@ Options
     excluded          : ''    
 }
 ```
+
+
+If you want to set custom options **after** you load the library (sync version):
+```javascript
+<script src="SmoothScroll.js"></script>
+<script>SmoothScroll({ keyboardSupport: false })</script>,
+```
+
+If you want to set custom options **before** you load the library (async version):
+```html
+<script>SmoothScrollOptions = { keyboardSupport: false }</script>
+<script async src="SmoothScroll.js"></script>
+```
+
+Or using an async loading library
+```javascript
+window.SmoothScrollOptions = { keyboardSupport: false }
+loadLibrary('SmoothScroll.js') // async loading
+```
