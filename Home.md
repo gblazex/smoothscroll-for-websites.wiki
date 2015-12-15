@@ -1,3 +1,12 @@
+# Installing #
+
+    npm install smoothscroll-for-websites
+    bower install --save smoothscroll-for-websites
+
+Or grab the latest version from cdnjs:
+
+https://cdnjs.com/libraries/smoothscroll
+
 # Public API #
 
 You set options by passing your custom options in an object:
