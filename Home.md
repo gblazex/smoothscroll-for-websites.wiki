@@ -3,7 +3,7 @@
     npm install smoothscroll-for-websites
     bower install --save smoothscroll-for-websites
 
-Or grab the latest version from cdnjs:
+Or grab the latest version from cdnjs (minified versions available):
 https://cdnjs.com/libraries/smoothscroll
 
 # Public API #
