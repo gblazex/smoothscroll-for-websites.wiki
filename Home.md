@@ -4,7 +4,6 @@
     bower install --save smoothscroll-for-websites
 
 Or grab the latest version from cdnjs:
-
 https://cdnjs.com/libraries/smoothscroll
 
 # Public API #
